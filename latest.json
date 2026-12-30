@@ -1,6 +1,6 @@
 {
-  "version": "1.5.0",
-  "url": "https://github.com/AdexanVR/gorebox-dist/releases/download/v1.5.0/Gorebox.zip",
-  "sha256": "e0530f7062952b2c52bf1bc18ac1c04f308592f33d7b056d83d8a8ef2bc25988",
-  "sig": "em8y2iN3eMqOa2kREMyIxWTfPRIru-NhfI6KvO-J46BsmmHj2_YhzRye1t2zAeHajBkAO4FfODLHxQoBminpVA"
+  "version": "1.5.1",
+  "url": "https://github.com/AdexanVR/gorebox-dist/releases/download/v1.5.1/Gorebox.zip",
+  "sha256": "e742224ec3721a55db1a8713c0bfc08521fa91b5c75a17552908db8676b901aa",
+  "sig": "KSaxlCZjU9ocPlyQOe5H4M4wQwxknp4Z5F2XqCg4c773Z0Q9O8oThOHK9OIOWhrR5Ah9CTyhbDVPOwcVQPhR1Q"
 }
